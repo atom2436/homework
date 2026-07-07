@@ -7,12 +7,22 @@ int main()
 	float averagescroe; 
 	cout << "您想知道第几位学生的平均成绩：" << endl;
 	cin >> n; 
+	if (!cin || n < 1 || n > 3)
+	{
+		cout << "输入无效，学生编号必须在 1 到 3 之间。" << endl;
+		return 1;
+	}
 	extern float avescroe(int);
 	averagescroe=avescroe(n);
 	cout << "第" << n << "位同学的平均成绩是：" << averagescroe << endl;
 	int m;
   cout << "您想查找哪门课程的最高成绩学生：" << endl; 
   cin >> m;
+	if (!cin || m < 1 || m > 5)
+	{
+		cout << "输入无效，课程编号必须在 1 到 5 之间。" << endl;
+		return 1;
+	}
 	extern  void findmax(int);
 	findmax(m);
 	return 0;
