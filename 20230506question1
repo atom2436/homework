@@ -16,17 +16,42 @@ int main()
 {   
     cout << "上机作业第1题。" << '\n' << "请输入这个人属于何种类型？" << endl;
     cin >> person.type;
+    if (cin.fail()) {
+        cerr << "输入错误：类型读取失败。" << endl;
+        return 1;
+    }
     cout << "请输入职业：" << endl;
     cin >> person.job;
+    if (cin.fail()) {
+        cerr << "输入错误：职业读取失败。" << endl;
+        return 1;
+    }
     cout << "请输入姓名：" << endl;
     cin >> person.name;
+    if (cin.fail()) {
+        cerr << "输入错误：姓名读取失败。" << endl;
+        return 1;
+    }
     cout << "请输入生日，按年 月 日的格式：" << '\n' << "年：" << endl;
     cin >> person.birth.year;
+    if (cin.fail()) {
+        cerr << "输入错误：年份读取失败。" << endl;
+        return 1;
+    }
     cout << "月：" << endl;
     cin >> person.birth.month;
+    if (cin.fail()) {
+        cerr << "输入错误：月份读取失败。" << endl;
+        return 1;
+    }
     cout << "日：" << endl;
-    cin >> person.birth.day; cout << endl;
-    cout << "以下是根据输入信息的输入：" << endl;
+    cin >> person.birth.day;
+    if (cin.fail()) {
+        cerr << "输入错误：日期读取失败。" << endl;
+        return 1;
+    }
+    cout << endl;
+    cout << "以下是根据输入信息的输出：" << endl;
     cout << person.type << person.job << "是" << person.name << "。" << endl;
     cout << "他的生日是：" << person.birth.year << "年" << person.birth.month << "月" << person.birth.day << "日。" << endl;
     return 0;
