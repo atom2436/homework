@@ -11,6 +11,7 @@
 以下为C++代码:
 #include <iostream>
 #include <string>
+#include <iomanip>
 #pragma warning(disable:4996)
 using namespace std;
 int main()
@@ -24,13 +25,13 @@ int main()
   cout << "请依次输入您老家、中大、您朋友读书所在的城市：" << endl;
   for (i = 0; i < 3; i++)
 	{	
-   		cin >> city1[i];
+   		cin >> setw(24) >> city1[i];
 		strcpy(city[i], strcat(city1[i], string[i]));	
 	}
 	cout << "请依次输入您老家、中大、您朋友读书所在的省份：" << endl;
 	for (i = 0; i < 3; i++)
 	{	
-   		cin >> prov[i];
+   		cin >> setw(24) >> prov[i];
 	}
 	cout << "上述三个地址分别是：" << endl;
 	for (i = 0; i < 3; i++)

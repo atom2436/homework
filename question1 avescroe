@@ -6,6 +6,7 @@ float avescroe(int x)
 {
 	int as;
 	int array[3][5] = { {85,78,99,96,88},{76,89,75,97,75},{64,92,90,73,56} };
+	if (x < 1 || x > 3) return 0;
 	as = float(array[x - 1][0] + array[x - 1][1] + array[x - 1][2] + array[x - 1][3] + array[x - 1][4]) / 5;
 	return as;
 }
